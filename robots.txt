@@ -1,13 +1,6 @@
 User-agent: *
-Disallow: /ashotinthearm/
 Disallow: /blazeorange/
 Disallow: /css/
-Disallow: /demo/
-Disallow: /email/
 Disallow: /fonts/
 Disallow: /images/
 Disallow: /js/
-Disallow: /no-crawl/
-Disallow: /redirects/
-Disallow: /resume/
-Disallow: /photos/v/WilcoChicago
